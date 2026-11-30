@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alien Client: a faster Minecraft launcher and client</title>
+<meta name="description" content="A free launcher and in-game client for Minecraft: Java Edition on Windows. Tested mod sets for every version, Modrinth and CurseForge in one place, and nothing running that you didn’t start.">
+<meta name="theme-color" content="#5dc143">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alien Client">
+<meta property="og:title" content="Alien Client: a faster Minecraft launcher and client">
+<meta property="og:description" content="More frames. Less everything else. A free launcher and in-game client for Minecraft: Java Edition.">
+<meta property="og:image" content="https://alieneverything.github.io/AlienClient/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Alien Client wordmark and the alien’s two eyes on a green field.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="40 16 206 252" aria-hidden="true" focusable="false">
+        <path class="mark-head" d="M143 19C200 19 244 60 244 118C244 180 205 232 170 255C156 265 130 265 116 255C81 232 42 180 42 118C42 60 86 19 143 19Z"/>
+        <use href="#eye-l" class="mark-eye"/><use href="#eye-r" class="mark-eye"/>
+      </svg>
+      <span translate="no">Alien Client</span>
+    </a>
+    <a class="btn btn-ink btn-small" href="#download">Download</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero green" aria-labelledby="hero-title">
+    <div class="wrap">
+      <svg class="eyes" viewBox="56 84 175 116" aria-hidden="true" focusable="false" data-eyes>
+        <defs>
+          <path id="eye-l" d="M79 90C92 89 103 112 113 140C120 160 128 176 128 192C100 198 64 154 64 118C64 100 70 90 79 90Z"/>
+          <path id="eye-r" d="M208 90C195 89 184 112 174 140C167 160 159 176 159 192C187 198 223 154 223 118C223 100 217 90 208 90Z"/>
+          <ellipse id="glint-l" cx="94" cy="121.5" rx="5.3" ry="24.5" transform="rotate(-27 94 121.5)"/>
+          <ellipse id="glint-r" cx="193" cy="121.5" rx="5.3" ry="24.5" transform="rotate(27 193 121.5)"/>
+          <clipPath id="clip-l"><use href="#eye-l"/></clipPath>
+          <clipPath id="clip-r"><use href="#eye-r"/></clipPath>
+        </defs>
+        <g class="eye" data-eye="97 142">
+          <g class="look">
+            <use href="#eye-l" class="eye-shape"/>
+            <g clip-path="url(#clip-l)"><g class="glint"><use href="#glint-l" class="glint-shape"/></g></g>
+          </g>
+        </g>
+        <g class="eye" data-eye="190 142">
+          <g class="look">
+            <use href="#eye-r" class="eye-shape"/>
+            <g clip-path="url(#clip-r)"><g class="glint"><use href="#glint-r" class="glint-shape"/></g></g>
+          </g>
+        </g>
+      </svg>
+
+      <h1 id="hero-title"><span>More frames.</span> <span>Less everything else.</span></h1>
+      <p class="lede">A free launcher and in-game client for Minecraft: Java Edition. Tested mod sets for every version, your mods from Modrinth and CurseForge in one place, and nothing running that you didn’t start.</p>
+      <div class="cta">
+        <a class="btn btn-ink" href="#download" data-download>Download for Windows</a>
+        <a class="text-link" href="#numbers">See the numbers</a>
+      </div>
+      <p class="fine">Free for Windows 10 and 11. Version <span data-version>0.1.0</span>.</p>
+    </div>
+  </section>
+
+  <section class="numbers night" id="numbers" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <h2 id="numbers-title">Measured, not promised.</h2>
+      <p class="key"><span class="key-block" aria-hidden="true"></span>One block is 250 FPS.</p>
+
+      <figure class="run">
+        <figcaption>On a public server, same spot, same settings.</figcaption>
+        <dl class="bars">
+          <div class="bar-row is-alien">
+            <dt>Alien Client</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.6"></i></span><span class="num"><span class="about">about</span> 4,400 FPS</span></dd>
+          </div>
+          <div class="bar-row">
+            <dt>Lunar Client</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.4"></i></span><span class="num"><span class="about">about</span> 3,600 FPS</span></dd>
+          </div>
+        </dl>
+      </figure>
+
+      <figure class="run">
+        <figcaption>Render distance 32, same world, same spot.</figcaption>
+        <dl class="bars">
+          <div class="bar-row is-alien">
+            <dt>Alien Client</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.56"></i></span><span class="num">1,590–1,690 FPS</span></dd>
+          </div>
+          <div class="bar-row">
+            <dt>Lunar Client</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="num">1,200–1,300 FPS</span></dd>
+          </div>
+        </dl>
+      </figure>
+
+      <figure class="run">
+        <figcaption>A new Alien instance, nothing changed.</figcaption>
+        <dl class="bars">
+          <div class="bar-row is-alien">
+            <dt>On Fabric</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="num">5,273 FPS</span></dd>
+          </div>
+          <div class="bar-row is-alien">
+            <dt>On NeoForge</dt>
+            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.26"></i></span><span class="num">5,065 FPS</span></dd>
+          </div>
+        </dl>
+      </figure>
+
+      <p class="footnote">Tested by the developer on one PC: RTX 5070, Core Ultra 5 250KF, 16&nbsp;GB RAM, 1920×1080, Minecraft 26.3. Your numbers depend on your hardware.</p>
+    </div>
+  </section>
+
+  <section class="launcher night" aria-labelledby="launcher-title">
+    <div class="wrap">
+      <h2 id="launcher-title">One launcher for every version you play.</h2>
+      <figure class="annotated">
+        <div class="frame">
+          <picture>
+            <source media="(max-width: 639px)" srcset="assets/img/launcher-phone-860.webp 860w, assets/img/launcher-phone-1720.webp 1720w" sizes="calc(100vw - 32px)" width="860" height="640">
+            <img src="assets/img/launcher-1440.webp" srcset="assets/img/launcher-1440.webp 1440w, assets/img/launcher-2880.webp 2880w" sizes="(min-width: 1296px) 1200px, 92vw" width="1440" height="640" loading="lazy" decoding="async" alt="The Alien Client launcher home screen: a Survival 26.3 instance with a Play button, and your instances below it, including the All the Mods 10 Sky modpack.">
+          </picture>
+        </div>
+        <ul class="notes">
+          <li class="note top elbow" style="--x: 1.2; --y: 29.5">Mods from Modrinth and CurseForge in one search, with clear warnings when two don’t get along.</li>
+          <li class="note top end" style="--x: 90.3; --y: 3">Hides to the tray while you play, using about 15&nbsp;MB.</li>
+          <li class="note bottom elbow" style="--x: 7.2; --y: 75.5">Modpacks in one click, with a backup before every update.</li>
+          <li class="note bottom" style="--x: 30; --y: 92.3">Brings over your CurseForge and Prism instances and your worlds.</li>
+        </ul>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ingame night" aria-labelledby="ingame-title">
+    <div class="wrap">
+      <h2 id="ingame-title">Built into the game, not bolted on.</h2>
+      <div class="shots">
+        <div class="shots-main">
+          <figure class="shot">
+            <img src="assets/img/game-title-960.webp" srcset="assets/img/game-title-960.webp 960w, assets/img/game-title-1920.webp 1920w" sizes="(min-width: 1296px) 780px, (min-width: 900px) 64vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The Minecraft title screen with Alien Client: a pixel-art night scene where a UFO beams up a cow, with an Alien settings button under Minecraft Realms.">
+            <figcaption>The Alien title screen, with your settings one click away.</figcaption>
+          </figure>
+          <p class="prose">For PvP and everyday play, it brings hitboxes, hit colour, a custom block outline, a crosshair editor, zoom, server-safe freelook and toggle sprint, along with waypoints, chat upgrades, shulker box previews, <span class="nowrap">auto-reconnect</span> and a nick hider.</p>
+        </div>
+        <div class="shots-side">
+          <figure class="shot">
+            <img src="assets/img/game-hud-editor-960.webp" srcset="assets/img/game-hud-editor-960.webp 960w, assets/img/game-hud-editor-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The HUD editor in game: modules such as coordinates, keystrokes, potion effects and armour outlined over a desert, with Reset all and Done buttons.">
+            <figcaption>Drag your HUD where you want it.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/game-waypoints-960.webp" srcset="assets/img/game-waypoints-960.webp 960w, assets/img/game-waypoints-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="Waypoints in a desert: labelled beams for Farm, Home and Mine with their distances, a death marker with its time, and a shared waypoint in chat.">
+            <figcaption>Waypoints with beams, and your last deaths marked.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/game-badge-960.webp" srcset="assets/img/game-badge-960.webp 960w, assets/img/game-badge-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="A player in a desert with a small green alien head beside their name tag and beside their name in the tab list.">
+            <figcaption>A small alien head marks other Alien Client players.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="refuse green" aria-labelledby="refuse-title">
+    <div class="wrap">
+      <h2 id="refuse-title">What it won’t do.</h2>
+      <ul class="refusals">
+        <li><span class="no">No ads.</span><span class="why">Nothing to sell you.</span></li>
+        <li><span class="no">No account with us.</span><span class="why">You sign in with Microsoft, like the official launcher.</span></li>
+        <li><span class="no">No tracking.</span><span class="why">No analytics, no telemetry.</span></li>
+        <li><span class="no">Nothing left running.</span><span class="why">Close it and it’s gone.</span></li>
+        <li><span class="no">No guessing.</span><span class="why">Clear defaults, and every setting is still yours under Advanced.</span></li>
+      </ul>
+      <p class="aside">The only Alien service is the one that shows who else uses Alien Client, and you can turn it off.</p>
+    </div>
+  </section>
+
+  <section class="download night" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="download-head">
+        <svg class="face" viewBox="56 84 175 116" aria-hidden="true" focusable="false">
+          <use href="#eye-l" class="eye-shape"/><use href="#glint-l" class="glint-shape"/>
+          <use href="#eye-r" class="eye-shape"/><use href="#glint-r" class="glint-shape"/>
+        </svg>
+        <h2 id="download-title">Ready when you are.</h2>
+      </div>
+      <a class="btn btn-alien" id="download-link" href="https://github.com/AlienEverything/AlienClient/releases/latest/download/AlienClient-Setup.exe">Download for Windows</a>
+      <ol class="steps">
+        <li>Download AlienClient-Setup.exe.</li>
+        <li>If Windows warns you, choose More info, then Run anyway. The app is new and not code-signed yet.</li>
+        <li>Sign in with Microsoft and pick a version.</li>
+      </ol>
+      <p class="needs">Needs Windows 10 or 11 (64-bit) and Minecraft: Java Edition. Updates install themselves.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer night">
+  <div class="wrap footer-in">
+    <p class="free">Alien Client is free.</p>
+    <ul class="footer-links">
+      <li><a href="https://github.com/AlienEverything/AlienClient/releases">Releases on GitHub</a></li>
+      <li><a href="https://github.com/AlienEverything/AlienClient/issues">Report a problem</a></li>
+    </ul>
+    <p class="legal">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </div>
+</footer>
+</body>
+</html>

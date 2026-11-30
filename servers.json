@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "servers": [
+    {"name": "MAP", "address": "AhsaCraft.lol", "description": "Featured"},
+    {"name": "Hypixel", "address": "mc.hypixel.net", "description": "Minigames, SkyBlock, Bed Wars"},
+    {"name": "CubeCraft", "address": "play.cubecraft.net", "description": "Minigames, Eggwars, SkyWars"},
+    {"name": "Wynncraft", "address": "play.wynncraft.com", "description": "MMORPG"},
+    {"name": "MCC Island", "address": "play.mccisland.net", "description": "Minigames"},
+    {"name": "2b2t", "address": "2b2t.org", "description": "Anarchy"},
+    {"name": "ManaCube", "address": "play.manacube.com", "description": "Skyblock, Parkour, Prison"},
+    {"name": "Complex Gaming", "address": "hub.mc-complex.com", "description": "Pixelmon, Survival, Factions"},
+    {"name": "Minemen Club", "address": "minemen.club", "description": "PvP practice"},
+    {"name": "Hoplite", "address": "hoplite.gg", "description": "Battle royale"},
+    {"name": "Pika Network", "address": "play.pika-network.net", "description": "Minigames, Bed Wars"},
+    {"name": "Jartex Network", "address": "play.jartexnetwork.com", "description": "Minigames, Survival"},
+    {"name": "BlocksMC", "address": "blocksmc.com", "description": "Minigames"},
+    {"name": "GommeHD", "address": "gommehd.net", "description": "Minigames"},
+    {"name": "Purple Prison", "address": "purpleprison.net", "description": "Prison"},
+    {"name": "Herobrine", "address": "herobrine.org", "description": "Survival, Skyblock"},
+    {"name": "Minewind", "address": "minewind.com", "description": "Survival PvP"},
+    {"name": "OPBlocks", "address": "play.opblocks.com", "description": "Prison, Skyblock"},
+    {"name": "Mineplex", "address": "us.mineplex.com", "description": "Minigames"},
+    {"name": "Insanity Craft", "address": "play.insanitycraft.net", "description": "Survival, Skyblock"}
+  ]
+}
