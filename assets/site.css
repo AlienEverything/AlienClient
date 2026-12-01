@@ -67,8 +67,8 @@
   --gutter: clamp(16px, 4vw, 48px);
   --wrap: 1200px;
   --space: clamp(80px, 11vw, 160px);
-  /* One terrain block of the stepped edges */
-  --block: clamp(16px, 2.5vw, 32px);
+  /* Height of the soft fade where the green dissolves into night */
+  --soft: clamp(140px, 20vw, 300px);
   --shadow: 6px;
 
   color-scheme: dark;
@@ -204,17 +204,11 @@ html { scrollbar-color: var(--dusk) var(--night); }
 .mark-head { fill: var(--ink); }
 .mark-eye { fill: var(--alien); }
 
-/* Hero: the face. The bottom edge steps down into night in block steps. */
+/* Hero: the face. The bottom edge fades softly into night. */
 .hero {
   padding-top: 76px;
-  padding-bottom: calc(var(--block) * 3 + clamp(56px, 8vw, 112px));
-  clip-path: polygon(
-    0 0, 100% 0, 100% 100%,
-    78% 100%, 78% calc(100% - var(--block)),
-    53% calc(100% - var(--block)), 53% calc(100% - 2 * var(--block)),
-    29% calc(100% - 2 * var(--block)), 29% calc(100% - 3 * var(--block)),
-    0 calc(100% - 3 * var(--block))
-  );
+  padding-bottom: calc(var(--soft) + clamp(32px, 5vw, 72px));
+  mask-image: linear-gradient(to bottom, #000 calc(100% - var(--soft)), rgb(0 0 0 / 0.84) calc(100% - var(--soft) * 0.75), rgb(0 0 0 / 0.5) calc(100% - var(--soft) * 0.5), rgb(0 0 0 / 0.16) calc(100% - var(--soft) * 0.25), transparent);
 }
 
 .eyes {
@@ -465,17 +459,10 @@ html { scrollbar-color: var(--dusk) var(--night); }
   .shots-side { margin-top: clamp(48px, 6vw, 96px); }
 }
 
-/* What it won't do: green again, stepped at both edges */
+/* What it won't do: green again, fading in and out of night at both edges */
 .refuse {
-  padding-block: calc(var(--block) * 3 + var(--space) * 0.6);
-  clip-path: polygon(
-    0 calc(3 * var(--block)), 24% calc(3 * var(--block)), 24% calc(2 * var(--block)),
-    51% calc(2 * var(--block)), 51% var(--block), 74% var(--block), 74% 0,
-    100% 0, 100% calc(100% - 3 * var(--block)),
-    82% calc(100% - 3 * var(--block)), 82% calc(100% - 2 * var(--block)),
-    57% calc(100% - 2 * var(--block)), 57% calc(100% - var(--block)),
-    31% calc(100% - var(--block)), 31% 100%, 0 100%
-  );
+  padding-block: calc(var(--soft) * 0.75 + var(--space) * 0.4);
+  mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.16) calc(var(--soft) * 0.25), rgb(0 0 0 / 0.5) calc(var(--soft) * 0.5), rgb(0 0 0 / 0.84) calc(var(--soft) * 0.75), #000 var(--soft), #000 calc(100% - var(--soft)), rgb(0 0 0 / 0.84) calc(100% - var(--soft) * 0.75), rgb(0 0 0 / 0.5) calc(100% - var(--soft) * 0.5), rgb(0 0 0 / 0.16) calc(100% - var(--soft) * 0.25), transparent);
 }
 .refusals {
   list-style: none;
