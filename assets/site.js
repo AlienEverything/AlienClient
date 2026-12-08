@@ -5,10 +5,9 @@ const downloadLink = document.getElementById("download-link");
 for (const a of document.querySelectorAll("[data-download]")) a.href = downloadLink.href;
 
 // The eyes: the glints (and a little the eyes) follow the pointer; they glance at the last tap on touch;
-// a blink every 6 to 10 s. Transforms only. With reduced motion nothing moves.
+// a blink every 6 to 10 s. Transforms only. They move even when the OS asks for less motion (owner decision).
 const svg = document.querySelector("[data-eyes]");
 const hero = svg.closest("section");
-const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 const [vbX, vbY, vbW] = svg.getAttribute("viewBox").split(" ").map(Number);
 
 const GLINT = { x: 9, y: 13 }; // furthest glint travel, SVG units (the eye is taller than wide)
@@ -111,21 +110,4 @@ function start() {
   io.observe(hero);
   scheduleBlink();
 }
-function stop() {
-  removeEventListener("pointermove", onMove);
-  removeEventListener("pointerdown", onTap);
-  document.removeEventListener("pointerout", onLeave);
-  removeEventListener("scroll", wake);
-  io.disconnect();
-  clearTimeout(blinkTimer);
-  cancelAnimationFrame(frame);
-  frame = 0;
-  visible = false;
-  for (const e of eyes) {
-    e.x = e.y = e.tx = e.ty = 0;
-    e.look.style.transform = e.glint.style.transform = "";
-  }
-}
-
-if (!reduce.matches) start();
-reduce.addEventListener("change", () => (reduce.matches ? stop() : start()));
+start();
