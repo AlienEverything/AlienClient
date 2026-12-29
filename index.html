@@ -78,18 +78,18 @@
   <section class="numbers night" id="numbers" aria-labelledby="numbers-title">
     <div class="wrap">
       <h2 id="numbers-title">Measured, not promised.</h2>
-      <p class="key"><span class="key-block" aria-hidden="true"></span>One block is 250 FPS.</p>
+      <p class="key">All bars share one scale. Where a bar goes dim, you see the range we measured.</p>
 
       <figure class="run">
         <figcaption>On a public server, same spot, same settings.</figcaption>
         <dl class="bars">
-          <div class="bar-row is-alien">
+          <div class="bar-row is-alien" style="--high: 6100">
             <dt>Alien Client</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.4"></i></span><span class="num"><span class="about">about</span> 6,100 FPS</span></dd>
+            <dd><span class="about">about</span> 6,100 <span class="unit">FPS</span></dd>
           </div>
-          <div class="bar-row">
+          <div class="bar-row" style="--high: 3900">
             <dt>Lunar Client</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.6"></i></span><span class="num"><span class="about">about</span> 3,900 FPS</span></dd>
+            <dd><span class="about">about</span> 3,900 <span class="unit">FPS</span></dd>
           </div>
         </dl>
       </figure>
@@ -97,13 +97,13 @@
       <figure class="run">
         <figcaption>Render distance 32, same world, same spot.</figcaption>
         <dl class="bars">
-          <div class="bar-row is-alien">
+          <div class="bar-row is-alien" style="--high: 4900; --low: 3700">
             <dt>Alien Client</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.2"></i></span><span class="num">3,700–4,900 FPS</span></dd>
+            <dd>3,700–4,900 <span class="unit">FPS</span></dd>
           </div>
-          <div class="bar-row">
+          <div class="bar-row" style="--high: 2100; --low: 1200">
             <dt>Lunar Client</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.6"></i></span><span class="num">1,200–2,100 FPS</span></dd>
+            <dd>1,200–2,100 <span class="unit">FPS</span></dd>
           </div>
         </dl>
       </figure>
@@ -111,13 +111,13 @@
       <figure class="run">
         <figcaption>A new Alien instance, nothing changed.</figcaption>
         <dl class="bars">
-          <div class="bar-row is-alien">
+          <div class="bar-row is-alien" style="--high: 5273">
             <dt>On Fabric</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="num">5,273 FPS</span></dd>
+            <dd>5,273 <span class="unit">FPS</span></dd>
           </div>
-          <div class="bar-row is-alien">
+          <div class="bar-row is-alien" style="--high: 5065">
             <dt>On NeoForge</dt>
-            <dd><span class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i style="--f: 0.26"></i></span><span class="num">5,065 FPS</span></dd>
+            <dd>5,065 <span class="unit">FPS</span></dd>
           </div>
         </dl>
       </figure>
@@ -133,7 +133,7 @@
         <div class="frame">
           <picture>
             <source media="(max-width: 639px)" srcset="assets/img/launcher-phone-860.webp 860w, assets/img/launcher-phone-1720.webp 1720w" sizes="calc(100vw - 32px)" width="860" height="510">
-            <img src="assets/img/launcher-1440.webp" srcset="assets/img/launcher-1440.webp 1440w, assets/img/launcher-2880.webp 2880w" sizes="(min-width: 1296px) 1200px, 92vw" width="1440" height="640" loading="lazy" decoding="async" alt="The Alien Client launcher home screen: Survival 26.3 as a big pixel planet over a green homeworld, with Play, two servers to join and a dock of your other worlds.">
+            <img src="assets/img/launcher-1440.webp" srcset="assets/img/launcher-1440.webp 1440w, assets/img/launcher-2880.webp 2880w" sizes="(min-width: 1296px) 1200px, 92vw" width="1440" height="640" loading="lazy" decoding="async" alt="The Alien Client launcher home screen: Survival 26.3 as a big pixel planet with a ring and a moon over a green homeworld, with Play, two servers to join and a dock of your other worlds.">
           </picture>
         </div>
         <ul class="notes">
@@ -152,22 +152,30 @@
       <div class="shots">
         <div class="shots-main">
           <figure class="shot">
-            <img src="assets/img/game-title-960.webp" srcset="assets/img/game-title-960.webp 960w, assets/img/game-title-1920.webp 1920w" sizes="(min-width: 1296px) 780px, (min-width: 900px) 64vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The Minecraft title screen with Alien Client: a pixel-art night scene where a UFO beams up a cow, with an Alien settings button under Minecraft Realms.">
+            <img src="assets/img/game-title-960.webp" srcset="assets/img/game-title-960.webp 960w, assets/img/game-title-1920.webp 1920w" sizes="(min-width: 1296px) 780px, (min-width: 900px) 64vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The Minecraft title screen with Alien Client: a pixel-art night scene where a UFO beams up a cow, next to glass buttons for Continue, Singleplayer, Multiplayer, Alien settings and Options.">
             <figcaption>The Alien title screen, with your settings one click away.</figcaption>
           </figure>
           <p class="prose">For PvP and everyday play, it brings hitboxes, hit colour, a custom block outline, a crosshair editor, zoom, server-safe freelook and toggle sprint, along with waypoints, chat upgrades, shulker box previews, <span class="nowrap">auto-reconnect</span> and a nick hider.</p>
+          <figure class="shot">
+            <img src="assets/img/game-settings-960.webp" srcset="assets/img/game-settings-960.webp 960w, assets/img/game-settings-1920.webp 1920w" sizes="(min-width: 1296px) 780px, (min-width: 900px) 64vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The Alien settings in game: a glass window with a sidebar for HUD, View, Combat, Chat and Tools, and a card with a switch for every mod.">
+            <figcaption>Every mod in one glass menu, dark or light.</figcaption>
+          </figure>
         </div>
         <div class="shots-side">
           <figure class="shot">
-            <img src="assets/img/game-hud-editor-960.webp" srcset="assets/img/game-hud-editor-960.webp 960w, assets/img/game-hud-editor-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The HUD editor in game: modules such as coordinates, keystrokes, potion effects and armour outlined over a desert, with Reset all and Done buttons.">
+            <img src="assets/img/game-hud-editor-960.webp" srcset="assets/img/game-hud-editor-960.webp 960w, assets/img/game-hud-editor-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The HUD editor in game: the FPS counter snaps to the middle over a river valley, next to coordinates, keystrokes, potion effects and armour, with a glass toolbar for styles, colours and Undo.">
             <figcaption>Drag your HUD where you want it.</figcaption>
           </figure>
           <figure class="shot">
-            <img src="assets/img/game-waypoints-960.webp" srcset="assets/img/game-waypoints-960.webp 960w, assets/img/game-waypoints-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="Waypoints in a desert: labelled beams for Farm, Home and Mine with their distances, a death marker with its time, and a shared waypoint in chat.">
+            <img src="assets/img/game-waypoints-960.webp" srcset="assets/img/game-waypoints-960.webp 960w, assets/img/game-waypoints-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="Waypoints over a river valley: labelled beams for Home, Island and Mine with their distances, and a red death marker with its time.">
             <figcaption>Waypoints with beams, and your last deaths marked.</figcaption>
           </figure>
           <figure class="shot">
-            <img src="assets/img/game-badge-960.webp" srcset="assets/img/game-badge-960.webp 960w, assets/img/game-badge-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="A player in a desert with a small green alien head beside their name tag and beside their name in the tab list.">
+            <img src="assets/img/game-pause-960.webp" srcset="assets/img/game-pause-960.webp 960w, assets/img/game-pause-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="The pause menu: a glass card with a picture of the world Riverside, its day, time played and last backup, next to tiles for Back to game, Alien settings and the rest.">
+            <figcaption>A pause menu that shows your world and backs it up.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/img/game-badge-960.webp" srcset="assets/img/game-badge-960.webp 960w, assets/img/game-badge-1920.webp 1920w" sizes="(min-width: 1296px) 380px, (min-width: 900px) 30vw, calc(100vw - 32px)" width="1920" height="1080" loading="lazy" decoding="async" alt="Two players by a river, each with a small green alien head beside their name tag and beside their name in the tab list.">
             <figcaption>A small alien head marks other Alien Client players.</figcaption>
           </figure>
         </div>

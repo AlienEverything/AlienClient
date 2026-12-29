@@ -1,8 +1,21 @@
-// Alien Client website: the download link and the hero's eyes. No requests, no tracking.
+// Alien Client website: the download link, the FPS bars and the hero's eyes. No requests, no tracking.
 
 // The release URL lives once, on #download-link. Other download buttons copy it (without JS they jump to #download).
 const downloadLink = document.getElementById("download-link");
 for (const a of document.querySelectorAll("[data-download]")) a.href = downloadLink.href;
+
+// The FPS bars run once, when most of their row is on screen.
+const runs = new IntersectionObserver((entries) => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) continue;
+    target.classList.remove("wait");
+    runs.unobserve(target);
+  }
+}, { threshold: 0.6 });
+for (const run of document.querySelectorAll(".run")) {
+  run.classList.add("wait");
+  runs.observe(run);
+}
 
 // The eyes: the glints (and a little the eyes) follow the pointer; they glance at the last tap on touch;
 // a blink every 6 to 10 s. Transforms only. They move even when the OS asks for less motion (owner decision).
